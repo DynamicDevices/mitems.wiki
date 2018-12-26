@@ -8,6 +8,12 @@ Approx £9
 
 https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetooth-WI-FI-Lora-Development-Board-p-1295045.html?rmmds=search&cur_warehouse=CN
 
+# Adafruit Feather 32u4
+
+300uA deep sleep
+
+https://shop.pimoroni.com/products/adafruit-feather-32u4-rfm95-lora-radio-868-or-915-mhz-radiofruit
+
 # ESP32 schematics / reference designs
 
 https://www.esp32.com/viewtopic.php?t=344
