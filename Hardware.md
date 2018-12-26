@@ -8,6 +8,12 @@ Approx £9
 
 https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetooth-WI-FI-Lora-Development-Board-p-1295045.html?rmmds=search&cur_warehouse=CN
 
+## TTGO / LoRa schematic here
+
+- Seems to use P_BOOST
+
+https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-1/10247/299
+
 # Adafruit Feather 32u4
 
 300uA deep sleep
