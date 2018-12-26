@@ -14,6 +14,14 @@ https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetoo
 
 https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-1/10247/299
 
+# LiPo batteries
+
+150mA - 27 x 20.5 x 4.3mm
+
+Datasheet - https://cdn.shopify.com/s/files/1/0174/1800/files/PKcell_LP402025_150mAh_Final.pdf?11497089046215477949
+
+https://shop.pimoroni.com/products/lipo-battery-pack?variant=20429081991
+
 # Adafruit Feather 32u4
 
 300uA deep sleep
