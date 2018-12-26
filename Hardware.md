@@ -12,6 +12,10 @@ https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetoo
 
 ## TTGO / LoRa schematic here
 
+(guesses)
+
+https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/tree/master/SchematicDiagram
+
 - Seems to use P_BOOST
 
 https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-1/10247/299
