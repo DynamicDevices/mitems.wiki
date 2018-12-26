@@ -6,6 +6,8 @@
 
 Approx £9
 
+52 x 25 x 7 mm
+
 https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetooth-WI-FI-Lora-Development-Board-p-1295045.html?rmmds=search&cur_warehouse=CN
 
 ## TTGO / LoRa schematic here
