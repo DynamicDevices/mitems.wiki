@@ -7,3 +7,11 @@
 Approx £9
 
 https://www.banggood.com/Wemos-TTGO-2Pcslot-ESP32-SX1276-LoRa-868-915MHz-Bluetooth-WI-FI-Lora-Development-Board-p-1295045.html?rmmds=search&cur_warehouse=CN
+
+# ESP32 schematics / reference designs
+
+https://www.esp32.com/viewtopic.php?t=344
+
+## Heltec
+
+https://github.com/Heltec-Aaron-Lee/WiFi_Kit_series/blob/master/SchematicDiagram/WIFI_Kit_32_Schematic_diagram.PDF
